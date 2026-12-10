@@ -62,5 +62,21 @@
     "puntsGPS": 10441,
     "desnivell": 1219,
     "fontActualitzada": 1796919952066
+  },
+  {
+    "id": "114263431",
+    "nom": "Maga",
+    "data": "2022-09-22",
+    "activitat": "Córrer",
+    "distancia": 10.3,
+    "desnivell": 707,
+    "descripcio": "Maga",
+    "enllac": "https://www.wikiloc.com/running-trails/maga-114263431",
+    "sortida": [
+      41.419945,
+      2.127608
+    ],
+    "puntsGPS": 1628,
+    "fontActualitzada": 1796921459033
   }
 ]

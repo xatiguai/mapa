@@ -1,0 +1,44 @@
+[
+  {
+    "id": "298353324",
+    "nom": "Tibidabo, Coll de les Torres i Coll de Can Cuiàs des de la Vila de Gràcia - Wikiloc",
+    "data": "2026-11-27",
+    "activitat": "Gravel",
+    "distancia": 41.2,
+    "descripcio": "Ruta circular des de la Vila de Gràcia passant per: \n- Parc de la Font del Racó (3.0 km) \n- Pont Funicular (4.9 km) \n- Font de Can Borni (5.8 km) \n- Tibidabo (8.0 km) \n- Coll de la Vinassa (9.0 km) \n- Coll del Gravat (10.6 km) \n- Revolt de les Monges (12.3 km) \n- Església de Santa Maria de Vallvidrera (13.2 km) \n- Font de Sant Tomàs (14.9 km) \n- Turó de Can Pasqual (17.0 km) \n- Coll de Can Mallol (18.6 km) \n- Ermita Santa Creu d'Olorda (19.6 km) \n- Turó d'en Pisca (21.9 km) \n- Torre del Bisbe (25.9 km) \n- Coll de les Torres (28.2 km) \n- Coll de Can Cuiàs (29.0 km) \n- Font de l'Espinagosa (29.9 km) \n- Font urbana (30.9 km) \n- Coll de l'Erola (34.1 km) \n- Font Tenebrosa (36.4 km) \n- Font de can Solé (37.5 km) \n- Viaducte de Vallcarca (39.7 km)",
+    "enllac": "https://www.wikiloc.com/gravel-bike-trails/tibidabo-coll-de-les-torres-i-coll-de-can-cuias-des-de-la-vila-de-gracia-298353324",
+    "sortida": [
+      41.4069,
+      2.153633
+    ],
+    "puntsGPS": 8646
+  },
+  {
+    "id": "297997483",
+    "nom": "Corriols d'Alella - Wikiloc",
+    "data": "2026-11-24",
+    "activitat": "BTT",
+    "distancia": 63.3,
+    "descripcio": "Ruta d'anada i tornada des de el Camp d'en Grassot i Gràcia Nova passant per:\n- Torre Agbar (3.0 km)\n- Parc Diagonal Mar (5.2 km)\n- Platja de l'Estació (10.5 km)\n- Platja del Cristall (12.2 km)\n- Turó de Montgat (14.2 km)\n- Platja del Masnou (17.3 km)\n- Puig Sardi (24.3 km)\n- Coll de Can Corbera (28.2 km)\n- Coll de Montcau (31.0 km)\n- Coll Mercader (36.0 km)\n- Dolmen de Can Gurri (39.3 km)\n- Platja dels Toldos (46.7 km)\n- Torre de Ca l'Alzina (48.1 km)\n- Monument Roca I Pi (51.8 km)\n- Jardins de Josep Pous i Pagès (56.9 km)\n- Parc del Centre del Poblenou (58.7 km)\n- Parc de les Glòries (60.0 km)",
+    "enllac": "https://www.wikiloc.com/mountain-biking-trails/corriols-dalella-297997483",
+    "sortida": [
+      41.405912,
+      2.160578
+    ],
+    "puntsGPS": 16187
+  },
+  {
+    "id": "299958247",
+    "nom": "Embalse de Aliaga, Mirador del Barranco de Villarrosario i Cascada río Guadalope des de Iglesia de San Juan Bautista - Wikiloc",
+    "data": "2026-12-06",
+    "activitat": "Senderisme",
+    "distancia": 16.2,
+    "descripcio": "Ruta circular facil des de Iglesia de San Juan Bautista passant per: \n- Embalse de Aliaga (3.6 km) \n- Mirador del Barranco de Villarrosario (4.7 km) \n- Cascada río Guadalope (5.6 km) \n- Central térmica de Aliaga (12.0 km) \n \nSón dos trams molt diferents. La primera part transcorre seguint el riu, pujant i baixant i passant per algunes passarel·les que li donen molt d'encant. Les vistes cap amunt són impressionants. En arribar a la carretera secundària canvia el tema. Fem una drecera al principi seguint una línia elèctrica que en fa estar atents per no perdre el camí i després pel costat de camps. Així arribem a la central tèrmica d'Aliaga. Impressionant la mole. Aquí comença una pujada no exigent per evitar tornar per carretera i deixant-nos una bones vistes de tota la zona.",
+    "enllac": "https://www.wikiloc.com/hiking-trails/embalse-de-aliaga-mirador-del-barranco-de-villarrosario-i-cascada-rio-guadalope-des-de-iglesia-de-s-299958247",
+    "sortida": [
+      40.674302,
+      -0.701493
+    ],
+    "puntsGPS": 13370
+  }
+]

@@ -78,5 +78,21 @@
     ],
     "puntsGPS": 1628,
     "fontActualitzada": 1796921459033
+  },
+  {
+    "id": "296903609",
+    "nom": "Borredà - Coll de Lligabosses - Coll de Montcada - Coll de la Ventosa - la Salut",
+    "data": "2026-11-17",
+    "activitat": "Altres",
+    "distancia": 124.9,
+    "desnivell": 1341,
+    "descripcio": "Ruta de Borredà a la Salut passant per:\n- Gorg de Cal Quimet (13.6 km)\n- Salt i Gorg de les Heures (16.7 km)\n- Església de Sant Vicenç (29.3 km)\n- Sant Feliu Sasserra (38.2 km)\n- Parc De Can Cruselles (58.3 km)\n- Cova del Cargolaire (63.2 km)\n- Coll de Lligabosses (73.2 km)\n- Coll de la Casilla (76.4 km)\n- Pantà de les Conques (81.1 km)\n- Balma de l’Aiguader de Baix (85.6 km)\n- Gorgs del Turell (90.4 km)\n- Ermita de Sant Pere d'Ullastre (96.5 km)\n- Font de Can Moragues (99.1 km)\n- Bassa de Can Català (102.4 km)\n- Pont De Torre Romeu (105.7 km)\n- Passera Del Riu Ripoll (110.6 km)\n- Parc del Riu Ripoll Ripollet (113.6 km)\n- Coll de Montcada (117.0 km)\n- Coll de la Ventosa (120.9 km)\n- Parroquia del Sant Crist (125.6 km)",
+    "enllac": "https://www.wikiloc.com/cycling-trails/borreda-coll-de-lligabosses-coll-de-montcada-coll-de-la-ventosa-la-salut-296903609",
+    "sortida": [
+      42.13753,
+      1.9939
+    ],
+    "puntsGPS": 489,
+    "fontActualitzada": 1796922244406
   }
 ]

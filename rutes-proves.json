@@ -1,7 +1,7 @@
 [
   {
     "id": "298353324",
-    "nom": "Tibidabo, Coll de les Torres i Coll de Can Cuiàs des de la Vila de Gràcia - Wikiloc",
+    "nom": "Tibidabo, Coll de les Torres i Coll de Can Cuiàs des de la Vila de Gràcia",
     "data": "2026-11-27",
     "activitat": "Gravel",
     "distancia": 41.2,
@@ -11,7 +11,9 @@
       41.4069,
       2.153633
     ],
-    "puntsGPS": 8646
+    "puntsGPS": 8646,
+    "desnivell": 1234,
+    "fontActualitzada": 1796918225681
   },
   {
     "id": "297997483",

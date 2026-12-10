@@ -17,7 +17,7 @@
   },
   {
     "id": "297997483",
-    "nom": "Corriols d'Alella - Wikiloc",
+    "nom": "Corriols d'Alella",
     "data": "2026-11-24",
     "activitat": "BTT",
     "distancia": 63.3,
@@ -27,7 +27,9 @@
       41.405912,
       2.160578
     ],
-    "puntsGPS": 16187
+    "puntsGPS": 16187,
+    "desnivell": 1557,
+    "fontActualitzada": 1796918225681
   },
   {
     "id": "299958247",

@@ -40,5 +40,19 @@
       -0.701493
     ],
     "puntsGPS": 13370
+  },
+  {
+    "id": "205336833",
+    "nom": "Tossal d'Estivella, Tossa Pelada i Pedró dels Quatre Batlles des de Parking El Sucre",
+    "data": "2025-03-17",
+    "activitat": "Esquí",
+    "distancia": 15.9,
+    "descripcio": "Ruta circular des de Parking El Sucre passant per: \n- Tossal d'Estivella (6.4 km) \n- Tossa Pelada (10.0 km) \n- Pedró dels Quatre Batlles (10.7 km) \n- Vulturó (11.8 km) \n- Clot de la Vall (14.2 km)",
+    "enllac": "https://www.wikiloc.com/back-country-skiing-trails/tossal-destivella-tossa-pelada-i-pedro-dels-quatre-batlles-des-de-parking-el-sucre-205336833",
+    "sortida": [
+      42.172765,
+      1.551642
+    ],
+    "puntsGPS": 10441
   }
 ]

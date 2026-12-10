@@ -33,7 +33,7 @@
   },
   {
     "id": "299958247",
-    "nom": "Embalse de Aliaga, Mirador del Barranco de Villarrosario i Cascada río Guadalope des de Iglesia de San Juan Bautista - Wikiloc",
+    "nom": "Embalse de Aliaga, Mirador del Barranco de Villarrosario i Cascada río Guadalope des de Iglesia de San Juan Bautista",
     "data": "2026-12-06",
     "activitat": "Senderisme",
     "distancia": 16.2,
@@ -43,7 +43,9 @@
       40.674302,
       -0.701493
     ],
-    "puntsGPS": 13370
+    "puntsGPS": 13370,
+    "desnivell": 694,
+    "fontActualitzada": 1796918225681
   },
   {
     "id": "205336833",

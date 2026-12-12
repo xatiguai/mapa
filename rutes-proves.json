@@ -94,5 +94,21 @@
     ],
     "puntsGPS": 489,
     "fontActualitzada": 1797092189666
+  },
+  {
+    "id": "282395402",
+    "nom": "Pirinexus 1/3 (Inici Ripoll): Ripoll - Capmany",
+    "data": "2024-07-19",
+    "activitat": "Bikepacking",
+    "distancia": 130.8,
+    "desnivell": 1578,
+    "descripcio": "Ruta de Ripoll a Capmany passant per: \n- Font Nova (3.0 km) \n- Parc de l'Estació (10.1 km) \n- Resclosa de Llaudet (13.5 km) \n- Pont de la Forcara (16.9 km) \n- Mina de Carbur (20.3 km) \n- Pont Nou (26.3 km) \n- Pont dels Solans (29.2 km) \n- Coll d'Ares (44.1 km) \n- Col de la Seille (50.6 km) \n- Font de l'arbre mentider (57.8 km) \n- Église Saint Pierre (91.3 km) \n- St Sebastien (97.9 km) \n- Riunoguès (114.3 km) \n- Coll de Panissars (119.0 km) \n- Pont de Sant Julià (123.8 km) \n- Església La Jonquera (126.8 km) \n- Menhir Quer Afumat I (132.2 km)",
+    "enllac": "https://www.wikiloc.com/bikepacking-trails/pirinexus-1-3-inici-ripoll-ripoll-capmany-282395402",
+    "sortida": [
+      42.197265,
+      2.19514
+    ],
+    "puntsGPS": 494,
+    "fontActualitzada": 1797092425983
   }
 ]

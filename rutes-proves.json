@@ -110,5 +110,21 @@
     ],
     "puntsGPS": 494,
     "fontActualitzada": 1797093294142
+  },
+  {
+    "id": "282395829",
+    "nom": "Pirinexus 3/3: Sant Feliu - Ripoll",
+    "data": "2024-07-21",
+    "activitat": "Bikepacking",
+    "distancia": 123.7,
+    "desnivell": 1698,
+    "descripcio": "Ruta de Sant Feliu de Guíxols a Ripoll passant per: \n- Font d'en Pi (3.2 km) \n- Pont de Salenys (8.7 km) \n- Font Llagostera (16.2 km) \n- Pont sobre la riera Verneda (21.3 km) \n- Parc del Carrilet (24.2 km) \n- Monument al Carrilet (29.9 km) \n- Pont sobre l'Onyar (33.9 km) \n- Parròquia de Sant Josep (37.4 km) \n- Parc d'Aigües Braves de la Pilastra (43.8 km) \n- Pont de Bonmatí (51.6 km) \n- Pont sobre la Riera d'Osor (55.9 km) \n- Pont del Pasteral (59.7 km) \n- Font dels Capellans (64.2 km) \n- Gorg de Can Poetí (71.4 km) \n- Gorg d'en Valls (74.9 km) \n- Pont de Ferro (77.6 km) \n- Coll de Bas (82.1 km) \n- Parc de Pedra Tosca (91.8 km) \n- Joan Pere Fontanella (94.7 km) \n- Collada de la Serrota (103.7 km) \n- Coll de Coubet (106.5 km) \n- Coll de Canes (109.5 km) \n- Pont De Samala (118.0 km) \n- Coll de la Creu (121.3 km)",
+    "enllac": "https://www.wikiloc.com/bikepacking-trails/pirinexus-3-3-sant-feliu-ripoll-282395829",
+    "sortida": [
+      41.780018,
+      3.027747
+    ],
+    "puntsGPS": 457,
+    "fontActualitzada": 1797094025688
   }
 ]

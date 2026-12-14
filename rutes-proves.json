@@ -142,5 +142,21 @@
     ],
     "puntsGPS": 11104,
     "fontActualitzada": 1797190096517
+  },
+  {
+    "id": "300971261",
+    "nom": "Bastiments pel Coll de la Marrana i Pic de la Dona",
+    "data": "2026-12-13",
+    "activitat": "Senderisme",
+    "distancia": 10.1,
+    "desnivell": 929,
+    "descripcio": "Ruta feta amb el Grup Bastiments dels Lluïsos de Gràcia.\nRuta circular des de Pas de muntanya passant per:\n- Pont sobre el Ter (0.5 km)\n- Refugi d'Ulldeter (0.7 km)\n- Coll de la Marrana (2.5 km)\n- Coll de la marrana (3.4 km)\n- Bastiments (4.0 km)\n- Pas del Bou (4.8 km)\n- Paso de montaña (5.1 km)\n- Coll de la Geganta (5.6 km)\n- Puig d'Ombriaga (6.1 km)\n- Pic de la Dona (7.4 km)\n- Pic de la Portella (8.2 km)\n- Portella de Mentet (8.8 km)\n- Font d'en Xavier (9.2 km)\n- Vallter (9.8 km)",
+    "enllac": "https://www.wikiloc.com/hiking-trails/bastiments-pel-coll-de-la-marrana-i-pic-de-la-dona-300971261",
+    "sortida": [
+      42.42147,
+      2.263808
+    ],
+    "puntsGPS": 393,
+    "fontActualitzada": 1797248825822
   }
 ]

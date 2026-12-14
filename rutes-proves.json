@@ -142,5 +142,21 @@
     ],
     "puntsGPS": 393,
     "fontActualitzada": 1797248825822
+  },
+  {
+    "id": "291187678",
+    "nom": "Sobrepuny de Baix, Sobrepuny i Collet del Faig des de Santuari de Lurda",
+    "data": "2026-10-11",
+    "activitat": "Senderisme",
+    "distancia": 8.9,
+    "desnivell": 883,
+    "descripcio": "Ruta circular des de Santuari de Lurda passant per:\n- Església De Sant Marti (0.4 km)\n- Font de Cal Patzi (0.7 km)\n- Ruïnes Cal Caselles (1.3 km)\n- Faig centenari (3.2 km)\n- Sobrepuny de Baix (3.8 km)\n- Sobrepuny (4.4 km)\n- Collet del Faig (4.7 km)\n- Mina de les Agudes (7.3 km)\n- Mina de l'Ínsula (7.9 km)",
+    "enllac": "https://www.wikiloc.com/hiking-trails/sobrepuny-de-baix-sobrepuny-i-collet-del-faig-des-de-santuari-de-lurda-291187678",
+    "sortida": [
+      42.1635,
+      1.884807
+    ],
+    "puntsGPS": 433,
+    "fontActualitzada": 1797250978738
   }
 ]
